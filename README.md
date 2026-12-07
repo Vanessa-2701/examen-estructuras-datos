@@ -107,9 +107,9 @@ El informe del examen contiene la descripción de los problemas, las estrategias
 **Videos de sustentación:**
 
 
-- Tree: Height of a Binary Tree: [Agregar enlace del video].
-- Jesse and Cookies: [Agregar enlace del video].
+- Tree: Height of a Binary Tree: [ https://youtu.be/3qi38P__U8w].
+- Jesse and Cookies: [https://youtu.be/m1wlhcgK4kk].
 
 ## Autora
 
-[Nombre completo de la estudiante]
+[Vanessa Ruano]
